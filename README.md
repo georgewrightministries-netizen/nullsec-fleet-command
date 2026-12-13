@@ -8,7 +8,8 @@ save format 1.
 
 Current version: **v0.021** — percentage repair modules at k = 0.35
 (Shield Booster restores 126 shield and Armor Repairer 84 armor per cycle on a
-stock Vulture; George's hands-on playtest is the final acceptance).
+stock Vulture). George's hands-on playtest passed on 2026-12-13 — v0.021 is
+accepted, which also closes the acceptance for v0.020's tenfold HP change.
 
 ## Layout
 - `releases/` — immutable shipped versions, one per tag (`v0.021`, ...),
