@@ -1,0 +1,2 @@
+7164ab4f9e6a1d10f9445d15064dcbef389a3dcd5f6400d706ecde3c29058deb  releases/Nullsec_Fleet_Command_v0.021.html
+9ff274e39461e81cab228d58587033acc6fbea560176cb19e630191bc2e12f96  releases/Nullsec_Fleet_Command_v0.021_Bundle.zip
